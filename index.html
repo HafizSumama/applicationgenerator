@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📄 Application Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h2>📄 Application Generator</h2>
+    <form id="appForm">
+      <label>Your Name:</label>
+      <input type="text" id="name" required placeholder="Enter your name">
+
+      <label>Class:</label>
+      <input type="text" id="class" required placeholder="Enter your class">
+
+      <label>Teacher/Principal:</label>
+      <input type="text" id="toWhom" required placeholder="e.g. Principal">
+
+      <label>Subject:</label>
+      <input type="text" id="subject" required placeholder="Enter subject">
+
+      <label>Reason:</label>
+      <textarea id="reason" rows="3" required placeholder="Enter your reason"></textarea>
+
+      <button type="submit">Generate Application</button>
+    </form>
+
+    <div id="output" class="application"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
